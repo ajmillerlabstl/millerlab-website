@@ -1,6 +1,6 @@
 ---
 name: Paige Bostic
-image: /images/tempheadshot.jpg
+image: /images/headshot.png
 role: technician
 description: Research Technician (2026-present)
 links:
